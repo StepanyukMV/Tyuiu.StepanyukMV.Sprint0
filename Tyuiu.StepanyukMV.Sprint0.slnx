@@ -7,4 +7,9 @@
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.StepanyukMV.Sprint0.Task1.V0/Tyuiu.StepanyukMV.Sprint0.Task1.V0.vcxproj" Id="ce41ed76-64b6-4819-99af-35e8d0ae92b7" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0.Lib/Tyuiu.StepanyukMV.Sprint0.Task2.V0.Lib.vcxproj" Id="0d38a1b3-9e63-485d-b662-eab42e3fabd0" />
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test/Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test.vcxproj" />
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0/Tyuiu.StepanyukMV.Sprint0.Task2.V0.vcxproj" Id="e3f5e526-54ec-4e96-8294-af1d18e5839a" />
+  </Folder>
 </Solution>
