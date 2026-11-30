@@ -12,4 +12,5 @@
     <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test/Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test.vcxproj" />
     <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0/Tyuiu.StepanyukMV.Sprint0.Task2.V0.vcxproj" Id="e3f5e526-54ec-4e96-8294-af1d18e5839a" />
   </Folder>
+  <Folder Name="/Task3/" />
 </Solution>
