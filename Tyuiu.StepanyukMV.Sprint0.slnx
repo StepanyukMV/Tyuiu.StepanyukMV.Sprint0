@@ -12,5 +12,9 @@
     <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test/Tyuiu.StepanyukMV.Sprint0.Task2.V0.Test.vcxproj" />
     <Project Path="Tyuiu.StepanyukMV.Sprint0.Task2.V0/Tyuiu.StepanyukMV.Sprint0.Task2.V0.vcxproj" Id="e3f5e526-54ec-4e96-8294-af1d18e5839a" />
   </Folder>
-  <Folder Name="/Task3/" />
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task3.V0.Lib/Tyuiu.StepanyukMV.Sprint0.Task3.V0.Lib.vcxproj" Id="8765f31d-8cda-426e-83ee-b24373ac9e74" />
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task3.V0.Test/Tyuiu.StepanyukMV.Sprint0.Task3.V0.Test.vcxproj" />
+    <Project Path="Tyuiu.StepanyukMV.Sprint0.Task3.V0/Tyuiu.StepanyukMV.Sprint0.Task3.V0.vcxproj" Id="7eb30e0f-10b2-4e9f-bc7a-708827f7a45e" />
+  </Folder>
 </Solution>
